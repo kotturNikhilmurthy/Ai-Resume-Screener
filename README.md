@@ -1,0 +1,11 @@
+Overview of the Project
+
+The AI Resume Screening System is a full stack web application developed using Java technologies that automates the process of resume evaluation and candidate shortlisting. The primary objective of the system is to assist recruiters in efficiently filtering and ranking job applicants based on their suitability for a specific job role. In traditional recruitment processes, manually reviewing hundreds or even thousands of resumes is time-consuming, inconsistent, and prone to human bias. This project addresses these challenges by integrating Artificial Intelligence (AI) techniques into a web-based recruitment platform.
+
+The system allows recruiters (administrators) to create job postings by entering job titles, required skills, qualifications, and experience criteria. Candidates can upload their resumes in formats such as PDF or DOC files through the user interface. Once uploaded, the backend system extracts textual content from the resume using document parsing techniques. Natural Language Processing (NLP) methods are then applied to identify key information such as skills, work experience, certifications, and educational background.
+
+The extracted resume data is compared with the job description using text similarity algorithms such as TF-IDF and cosine similarity. Based on this comparison, the system generates a matching score that indicates how well a candidate fits the job requirements. Candidates are then ranked in descending order according to their scores, allowing recruiters to quickly identify the most suitable applicants.
+
+The application is developed using Spring Boot for backend processing, REST APIs for communication between frontend and backend, and a relational database such as MySQL for data storage. The frontend provides an interactive dashboard where recruiters can manage job postings, view candidate rankings, and shortlist applicants.
+
+Overall, the AI Resume Screening System improves hiring efficiency, reduces manual effort, ensures consistent evaluation criteria, and demonstrates the practical implementation of AI techniques within a Java-based full stack application. This project combines software development, database management, and machine learning concepts to solve a real-world recruitment problem effectively.
